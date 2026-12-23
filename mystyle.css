@@ -1,0 +1,42 @@
+body {
+  background-color: lightblue;
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+
+h1 {
+  color: navy;
+  margin-left: 20px;
+}
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  border-radius: 5px; /* 5px rounded corners */
+}
+
+/* Add rounded corners to the top left and the top right corner of the image */
+img {
+  border-radius: 5px 5px 0 0;
+}
+.container {
+  padding: 2px 16px;
+}
+p.one {
+  border-style: solid;
+  border-color: white;
+}
+table, th, td {
+  border: 10px solid black;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    width: 200px;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+.container {
+  display: flex;
+  background-color:silver;
+}
